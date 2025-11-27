@@ -5,4 +5,4 @@ Receipt Manager is a Spring Boot application that receives and stores a store's 
 ER diagram for the application's database with crow's foot notation.
 
 
-<img width="781" height="641" alt="receipt-manager-er-diagram-v2 drawio" src="https://github.com/user-attachments/assets/fc865397-fd8a-4658-9d98-df36a5ec277d" />
+<img width="781" height="641" alt="receipt-manager-er-diagram-v3 drawio" src="https://github.com/user-attachments/assets/2e61e575-ad1e-4889-8631-ea4de88fe717" />
